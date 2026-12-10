@@ -1,7 +1,7 @@
 {
   "name": "smq-pro",
   "private": true,
-  "version": "1.1.4",
+  "version": "1.1.6",
   "description": "SMQ Pro - SYSTEME DE MANAGEMENT DE LA QUALITE",
   "author": "Intercocina",
   "main": "electron/main.js",
@@ -63,7 +63,7 @@
       }
     ],
     "win": {
-      "icon": "build/icon.png",
+      "icon": "build/icon.ico",
       "executableName": "SMQ",
       "target": [
         {
@@ -82,13 +82,14 @@
     },
     "nsis": {
       "oneClick": false,
-      "perMachine": true,
-      "allowElevation": true,
+      "perMachine": false,
+      "allowElevation": false,
       "allowToChangeInstallationDirectory": true,
       "runAfterFinish": true
     },
     "msi": {
-      "perMachine": true
+      "oneClick": true,
+      "perMachine": false
     },
     "mac": {
       "target": "dmg",
